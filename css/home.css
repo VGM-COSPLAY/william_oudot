@@ -104,7 +104,7 @@ body {
 ========================= */
 @media screen and (min-width: 1024px) {
     .home-hero {
-        background: url("images/fond_home_desktop.jpg") center center no-repeat;
+        background: url("images/fond_home_desktop.png") center center no-repeat;
         background-size: cover;
         padding-top: 400px;       /* espace pour slogan desktop */
     }
